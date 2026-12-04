@@ -29,11 +29,11 @@
 
 ### Latest Youtube Videos
 <!-- YOUTUBE:START -->
+- [Big Dawgs in Bengaluru! 🇮🇳🔥 The energy was insane  #hanumankind #bigdawgs #bengaluru #hiphop](https://www.youtube.com/shorts/G8GZyaCGLqY)
 - [As If It’s Your Last   Blackpink LA Night 2! 🖤💗 #blackpink #rosé #losangeles #kpop #bornpink](https://www.youtube.com/shorts/Fu9h7iT2g7U)
 - [Lorde performing Current Affairs live! 🎤✨ The Ultrasound Tour is magic  #lorde #ultrasoundtour](https://www.youtube.com/shorts/yaR2o76j8Hk)
 - [Out on the edge of something beautiful  🌊✨ #lany #thickandthin #livemusic #aestheticedits](https://www.youtube.com/shorts/_DAf68X0UCE)
 - [Manifesting this moment forever! ✨ Front row for the surprise song set was a dream  🎸🫶 @taylorswif](https://www.youtube.com/shorts/AFFHApiyXZo)
-- [LISA energy is unmatched! 🔥✨ #blackpink #lisa #kpop #foryou #lalisa](https://www.youtube.com/shorts/O5Ei3Elt89Y)
 <!-- YOUTUBE:END -->
 
 <details> 
