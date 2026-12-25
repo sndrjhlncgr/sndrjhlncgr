@@ -1,6 +1,6 @@
 <div align="center">
 
-[<img src="https://readme-spotify-status-rho.vercel.app/api/run-spotify-status.py" alt="s4nx Playing Now" width="380" />](https://open.spotify.com/playlist/0f2jH42JiPpC1K7E87RA3C)
+[<img src="https://github-spotify-readme-rho.vercel.app/api/run-spotify-status.py" alt="s4nx Playing Now" width="380" />](https://open.spotify.com/playlist/0f2jH42JiPpC1K7E87RA3C)
 
 ### I'm a Gamer, Full Stack Developer, Graphic Designer and Video Content Creator!
 
