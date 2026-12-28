@@ -67,4 +67,4 @@
 [facebook]: https://www.facebook.com/cagarasandro/
 [youtube]: https://www.youtube.com/@musictasteofficial
 [instagram]: https://www.instagram.com/sndcgr.dll/
-[linkedin]: https://www.linkedin.com/in/sandrocagara/
+[linkedin]: https://www.linkedin.com/in/sandrojhulianocagara/
