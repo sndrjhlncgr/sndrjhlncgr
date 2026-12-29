@@ -47,11 +47,11 @@
 
 ### 🎬 Latest Youtube Videos
 <!-- YOUTUBE:START -->
+- [In a world made of fantasy    ✨ Team live in London! 🫶 #lorde #ultrasoundtour #team #london](https://www.youtube.com/shorts/i8lntQXWv8U)
 - [An up and coming band opening for Taylor This girl has a bright future! lol 🎸✨ @paramore #paramore](https://www.youtube.com/shorts/w0r7f4QMPGk)
 - [Add up my love, the song that you are  ✨ Clairo bringing all the vibes to NYC! 🍎🎤 #addupmylove #cl](https://www.youtube.com/shorts/PhykQHo3oJQ)
 - [Supercut   Lorde LIVE in Auckland! 🇳🇿✨ @lorde #lorde #lordemusic #supercut #auckland #concert #liv](https://www.youtube.com/shorts/JE82lEy889s)
 - [Living the fantasy with Lorde in London! 🎡🎤 #lordemusic #ultrasoundtour #team #livemusic #london](https://www.youtube.com/shorts/gmH869R-634)
-- [Big Dawgs in Bengaluru! 🇮🇳🔥 The energy was insane  #hanumankind #bigdawgs #bengaluru #hiphop](https://www.youtube.com/shorts/G8GZyaCGLqY)
 <!-- YOUTUBE:END -->
 
 <details> 
