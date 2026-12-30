@@ -1,0 +1,23 @@
+name: Runner
+
+on:
+  schedule:
+    - cron: '37 1 * * *' # 9:37 AM Manila
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Commit and push
+        run: |
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+
+          messages=("chore: daily check-in" "chore: keep things moving" "chore: another day, another commit" "chore: heartbeat")
+          git commit --allow-empty -m "${messages[RANDOM % ${#messages[@]}]}"
+          git push
