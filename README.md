@@ -48,8 +48,7 @@
 <h2 align="center">🎬 Latest Videos</h2>
 
 <p align="center">
-<!-- YOUTUBE:START -->
-<!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/i8lntQXWv8U"><img src="https://i.ytimg.com/vi/i8lntQXWv8U/oardefault.jpg" width="130" alt="In a world made of fantasy ✨ Team live in London! 🫶" title="In a world made of fantasy ✨ Team live in London! 🫶"></a><a href="https://www.youtube.com/shorts/w0r7f4QMPGk"><img src="https://i.ytimg.com/vi/w0r7f4QMPGk/oardefault.jpg" width="130" alt="An up and coming band opening for Taylor This girl has a bright future! lol 🎸✨" title="An up and coming band opening for Taylor This girl has a bright future! lol 🎸✨"></a><a href="https://www.youtube.com/shorts/PhykQHo3oJQ"><img src="https://i.ytimg.com/vi/PhykQHo3oJQ/oardefault.jpg" width="130" alt="Add up my love, the song that you are ✨ Clairo bringing all the vibes to NYC! 🍎🎤" title="Add up my love, the song that you are ✨ Clairo bringing all the vibes to NYC! 🍎🎤"></a><!-- YOUTUBE:END -->
 </p>
   
 [spotify]: https://open.spotify.com/playlist/0f2jH42JiPpC1K7E87RA3C?si=DBtU39CfTCi089pCMpKZ9Q
