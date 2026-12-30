@@ -115,6 +115,12 @@
 
 <p align="center">
 <!-- YOUTUBE:START -->
+<a href="https://www.youtube.com/shorts/i8lntQXWv8U"><img src="assets/yt/1.svg" width="15.8%" alt="YouTube video 1"></a>
+<a href="https://www.youtube.com/shorts/w0r7f4QMPGk"><img src="assets/yt/2.svg" width="15.8%" alt="YouTube video 2"></a>
+<a href="https://www.youtube.com/shorts/PhykQHo3oJQ"><img src="assets/yt/3.svg" width="15.8%" alt="YouTube video 3"></a>
+<a href="https://www.youtube.com/shorts/JE82lEy889s"><img src="assets/yt/4.svg" width="15.8%" alt="YouTube video 4"></a>
+<a href="https://www.youtube.com/shorts/gmH869R-634"><img src="assets/yt/5.svg" width="15.8%" alt="YouTube video 5"></a>
+<a href="https://www.youtube.com/shorts/G8GZyaCGLqY"><img src="assets/yt/6.svg" width="15.8%" alt="YouTube video 6"></a>
 <!-- YOUTUBE:END -->
 </p>
 
