@@ -1,60 +1,57 @@
 <div align="center">
 
-[<img src="https://github-spotify-readme-rho.vercel.app/api/run-spotify-status.py" alt="s4nx Playing Now" width="380" />](https://open.spotify.com/playlist/0f2jH42JiPpC1K7E87RA3C)
+### Hi, I'm Sandro 👋
 
-### I'm a Gamer, Full Stack Developer, Graphic Designer and Video Content Creator!
+**Full Stack Developer · Graphic Designer · Video Content Creator · Gamer**
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)][youtube]
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)][facebook]
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)][instagram]
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)][linkedin]
-[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=flat-square&logo=spotify&logoColor=white)][spotify]
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)][youtube]
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)][facebook]
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)][instagram]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)][linkedin]
+[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)][spotify]
+
+[<img src="https://github-spotify-readme-rho.vercel.app/api/run-spotify-status.py" alt="s4nx Playing Now" width="380">][spotify]
 
 </div>
 
-- 🎧 I like listening to music
-- 🔎 I’m looking to collaborate with other content creators
-- 🏁 2027 Goals: Contribute more to Open Source projects
-- 💯 My hobby is to play games, coding and design anything
+### 🚀 About Me
+
+- 💻 I build web apps and design visuals and videos
+- 🤝 Open to collaborating with other content creators
+- 🎯 **2027 goal:** contribute more to open source
+- 🎮 Off the clock: gaming, music, coding and design
+
+### 🛠️ Tech Stack
 
 <div align="center">
 
-<img alt="Adobe Photoshop" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" />
-<img alt="Adobe Illustrator" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" />
-<img alt="Adobe Premiere Pro" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-plain.svg" />
-<img alt="Adobe Audition" width="28px" src="https://helpx.adobe.com/content/dam/help/mnemonics/au_cc_app_RGB.svg" />
-<img alt="HTML5" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-<img alt="CSS3" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-<img alt="Sass" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" />
-<img alt="Tailwind CSS" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" />
-<img alt="JavaScript" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-<img alt="TypeScript" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-<img alt="Vue.js" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" />
-<img alt="React" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img alt="PHP" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-<img alt="Laravel" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" />
-<img alt="Node.js" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-<img alt="Python" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-<img alt="Java" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-<img alt="MySQL" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-<img alt="MongoDB" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
-<img alt="Visual Studio Code" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
-<img alt="Docker" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
-<img alt="Git" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img alt="GitHub" width="28px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,js,ts,vue,react" alt="HTML, CSS, Sass, Tailwind, JavaScript, TypeScript, Vue, React">
+
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,py,java,mysql,mongodb" alt="PHP, Laravel, Node.js, Python, Java, MySQL, MongoDB">
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=vscode,docker,git,github" alt="VS Code, Docker, Git, GitHub">
+
+**Design & Video**
+
+<img src="https://skillicons.dev/icons?i=ps,ai,pr,au" alt="Photoshop, Illustrator, Premiere Pro, Audition">
 
 </div>
 
-<h2 align="center">🎬 Latest Videos</h2>
+### 🎬 Latest Videos
 
 <p align="center">
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/i8lntQXWv8U"><img src="https://i.ytimg.com/vi/i8lntQXWv8U/oardefault.jpg" width="130" alt="In a world made of fantasy ✨ Team live in London! 🫶" title="In a world made of fantasy ✨ Team live in London! 🫶"></a><a href="https://www.youtube.com/shorts/w0r7f4QMPGk"><img src="https://i.ytimg.com/vi/w0r7f4QMPGk/oardefault.jpg" width="130" alt="An up and coming band opening for Taylor This girl has a bright future! lol 🎸✨" title="An up and coming band opening for Taylor This girl has a bright future! lol 🎸✨"></a><a href="https://www.youtube.com/shorts/PhykQHo3oJQ"><img src="https://i.ytimg.com/vi/PhykQHo3oJQ/oardefault.jpg" width="130" alt="Add up my love, the song that you are ✨ Clairo bringing all the vibes to NYC! 🍎🎤" title="Add up my love, the song that you are ✨ Clairo bringing all the vibes to NYC! 🍎🎤"></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START -->
+<!-- YOUTUBE:END -->
 </p>
-  
-[spotify]: https://open.spotify.com/playlist/0f2jH42JiPpC1K7E87RA3C?si=DBtU39CfTCi089pCMpKZ9Q
-[udemy]: https://www.udemy.com/course/animated-infographics-with-after-effects
-[coursera]: https://www.coursera.org/learn/python-data
-[facebook]: https://www.facebook.com/cagarasandro/
+
+[spotify]: https://open.spotify.com/playlist/0f2jH42JiPpC1K7E87RA3C
 [youtube]: https://www.youtube.com/@musictasteofficial
+[facebook]: https://www.facebook.com/cagarasandro/
 [instagram]: https://www.instagram.com/sndcgr.dll/
 [linkedin]: https://www.linkedin.com/in/sandrojhulianocagara/
