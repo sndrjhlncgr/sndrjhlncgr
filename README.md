@@ -52,13 +52,7 @@
 <!-- YOUTUBE:START --><td width="160" align="center" valign="top"><a href="https://www.youtube.com/shorts/i8lntQXWv8U"><img src="https://i.ytimg.com/vi/i8lntQXWv8U/oardefault.jpg" width="140" alt="In a world made of fantasy ✨…"></a><br><sub><a href="https://www.youtube.com/shorts/i8lntQXWv8U">In a world made of fantasy ✨…</a></sub><br><sub>Dec 29, 2026</sub></td><td width="160" align="center" valign="top"><a href="https://www.youtube.com/shorts/w0r7f4QMPGk"><img src="https://i.ytimg.com/vi/w0r7f4QMPGk/oardefault.jpg" width="140" alt="An up and coming band openin…"></a><br><sub><a href="https://www.youtube.com/shorts/w0r7f4QMPGk">An up and coming band openin…</a></sub><br><sub>Dec 25, 2026</sub></td><td width="160" align="center" valign="top"><a href="https://www.youtube.com/shorts/PhykQHo3oJQ"><img src="https://i.ytimg.com/vi/PhykQHo3oJQ/oardefault.jpg" width="140" alt="Add up my love, the song tha…"></a><br><sub><a href="https://www.youtube.com/shorts/PhykQHo3oJQ">Add up my love, the song tha…</a></sub><br><sub>Dec 23, 2026</sub></td><!-- YOUTUBE:END -->
 </tr>
 </table>
-
-<p align="center">
-  <a href="https://www.youtube.com/channel/UCi3mbICnce7yIU1NGhgoSPw">
-    <img src="https://img.shields.io/badge/Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe on YouTube">
-  </a>
-</p>
- 
+  
 [spotify]: https://open.spotify.com/playlist/0f2jH42JiPpC1K7E87RA3C?si=DBtU39CfTCi089pCMpKZ9Q
 [udemy]: https://www.udemy.com/course/animated-infographics-with-after-effects
 [coursera]: https://www.coursera.org/learn/python-data
