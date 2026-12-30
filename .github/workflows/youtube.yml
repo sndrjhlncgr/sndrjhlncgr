@@ -29,4 +29,7 @@ jobs:
           commit_message: 'docs: update latest YouTube videos'
           custom_tags: videoId/yt:videoId/
           date_format: 'mmm d, yyyy'
-          template: '<td width="33%" align="center" valign="top"><a href="$url"><img src="https://i.ytimg.com/vi/$videoId/mqdefault.jpg" width="100%" alt="Video thumbnail"></a><br><a href="$url"><b>$title</b></a><br><sub>📅 $date</sub></td>'
+          item_exec: |
+            post.title = post.title.replace(/[#@]\S+/g, '').replace(/\s+/g, ' ').trim();
+            if (post.title.length > 40) post.title = post.title.slice(0, 40).trim() + '…';
+          template: '<td width="33%" align="center" valign="top"><a href="$url"><img src="https://i.ytimg.com/vi/$videoId/oardefault.jpg" width="240" alt="$title"></a><br><br><a href="$url"><b>$title</b></a><br><sub>$date</sub></td>'
