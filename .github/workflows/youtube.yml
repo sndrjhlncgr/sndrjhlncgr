@@ -27,3 +27,5 @@ jobs:
           retry_count: 3
           retry_wait_time: 10
           commit_message: 'docs: update latest YouTube videos'
+          custom_tags: videoId/yt:videoId/
+          template: '<a href="$url"><img src="https://i.ytimg.com/vi/$videoId/mqdefault.jpg" width="32%" alt="Watch on YouTube"></a> '
