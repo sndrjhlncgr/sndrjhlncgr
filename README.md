@@ -46,13 +46,7 @@
 </div>
 
 ### 🎬 Latest Youtube Videos
-<!-- YOUTUBE:START -->
-- [In a world made of fantasy    ✨ Team live in London! 🫶 #lorde #ultrasoundtour #team #london](https://www.youtube.com/shorts/i8lntQXWv8U)
-- [An up and coming band opening for Taylor This girl has a bright future! lol 🎸✨ @paramore #paramore](https://www.youtube.com/shorts/w0r7f4QMPGk)
-- [Add up my love, the song that you are  ✨ Clairo bringing all the vibes to NYC! 🍎🎤 #addupmylove #cl](https://www.youtube.com/shorts/PhykQHo3oJQ)
-- [Supercut   Lorde LIVE in Auckland! 🇳🇿✨ @lorde #lorde #lordemusic #supercut #auckland #concert #liv](https://www.youtube.com/shorts/JE82lEy889s)
-- [Living the fantasy with Lorde in London! 🎡🎤 #lordemusic #ultrasoundtour #team #livemusic #london](https://www.youtube.com/shorts/gmH869R-634)
-<!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/i8lntQXWv8U"><img src="https://i.ytimg.com/vi/i8lntQXWv8U/mqdefault.jpg" width="32%" alt="Watch on YouTube"></a><a href="https://www.youtube.com/shorts/w0r7f4QMPGk"><img src="https://i.ytimg.com/vi/w0r7f4QMPGk/mqdefault.jpg" width="32%" alt="Watch on YouTube"></a><a href="https://www.youtube.com/shorts/PhykQHo3oJQ"><img src="https://i.ytimg.com/vi/PhykQHo3oJQ/mqdefault.jpg" width="32%" alt="Watch on YouTube"></a><a href="https://www.youtube.com/shorts/JE82lEy889s"><img src="https://i.ytimg.com/vi/JE82lEy889s/mqdefault.jpg" width="32%" alt="Watch on YouTube"></a><a href="https://www.youtube.com/shorts/gmH869R-634"><img src="https://i.ytimg.com/vi/gmH869R-634/mqdefault.jpg" width="32%" alt="Watch on YouTube"></a><!-- YOUTUBE:END -->
 
 <details> 
   <summary>📊 My Github Stats</summary> 
