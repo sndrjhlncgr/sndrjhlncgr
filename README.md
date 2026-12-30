@@ -49,8 +49,7 @@
 
 <table>
 <tr>
-<!-- YOUTUBE:START -->
-<!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><td width="33%" align="center" valign="top"><a href="https://www.youtube.com/shorts/i8lntQXWv8U"><img src="https://i.ytimg.com/vi/i8lntQXWv8U/mqdefault.jpg" width="100%" alt="Video thumbnail"></a><br><a href="https://www.youtube.com/shorts/i8lntQXWv8U"><b>In a world made of fantasy    ✨ Team live in London! 🫶 #lorde #ultrasoundtour #team #london</b></a><br><sub>📅 Dec 29, 2026</sub></td><td width="33%" align="center" valign="top"><a href="https://www.youtube.com/shorts/w0r7f4QMPGk"><img src="https://i.ytimg.com/vi/w0r7f4QMPGk/mqdefault.jpg" width="100%" alt="Video thumbnail"></a><br><a href="https://www.youtube.com/shorts/w0r7f4QMPGk"><b>An up and coming band opening for Taylor This girl has a bright future! lol 🎸✨ @paramore #paramore</b></a><br><sub>📅 Dec 25, 2026</sub></td><td width="33%" align="center" valign="top"><a href="https://www.youtube.com/shorts/PhykQHo3oJQ"><img src="https://i.ytimg.com/vi/PhykQHo3oJQ/mqdefault.jpg" width="100%" alt="Video thumbnail"></a><br><a href="https://www.youtube.com/shorts/PhykQHo3oJQ"><b>Add up my love, the song that you are  ✨ Clairo bringing all the vibes to NYC! 🍎🎤 #addupmylove #cl</b></a><br><sub>📅 Dec 23, 2026</sub></td><!-- YOUTUBE:END -->
 </tr>
 </table>
 
