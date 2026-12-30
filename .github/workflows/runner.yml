@@ -2,7 +2,7 @@ name: Runner
 
 on:
   schedule:
-    - cron: '37 1 * * *' # 9:37 AM Manila
+    - cron: '00 1 * * *' # 9:00 AM Manila
   workflow_dispatch:
 
 permissions:
