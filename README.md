@@ -45,8 +45,20 @@
 
 </div>
 
-### 🎬 Latest Youtube Videos
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/i8lntQXWv8U"><img src="https://i.ytimg.com/vi/i8lntQXWv8U/mqdefault.jpg" width="32%" alt="Watch on YouTube"></a><a href="https://www.youtube.com/shorts/w0r7f4QMPGk"><img src="https://i.ytimg.com/vi/w0r7f4QMPGk/mqdefault.jpg" width="32%" alt="Watch on YouTube"></a><a href="https://www.youtube.com/shorts/PhykQHo3oJQ"><img src="https://i.ytimg.com/vi/PhykQHo3oJQ/mqdefault.jpg" width="32%" alt="Watch on YouTube"></a><a href="https://www.youtube.com/shorts/JE82lEy889s"><img src="https://i.ytimg.com/vi/JE82lEy889s/mqdefault.jpg" width="32%" alt="Watch on YouTube"></a><a href="https://www.youtube.com/shorts/gmH869R-634"><img src="https://i.ytimg.com/vi/gmH869R-634/mqdefault.jpg" width="32%" alt="Watch on YouTube"></a><!-- YOUTUBE:END -->
+<h2 align="center">🎬 Latest Videos</h2>
+
+<table>
+<tr>
+<!-- YOUTUBE:START -->
+<!-- YOUTUBE:END -->
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://www.youtube.com/channel/UCi3mbICnce7yIU1NGhgoSPw">
+    <img src="https://img.shields.io/badge/Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe on YouTube">
+  </a>
+</p>
 
 <details> 
   <summary>📊 My Github Stats</summary> 
