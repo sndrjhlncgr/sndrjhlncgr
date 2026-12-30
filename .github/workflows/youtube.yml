@@ -30,6 +30,5 @@ jobs:
           custom_tags: videoId/yt:videoId/
           date_format: 'mmm d, yyyy'
           item_exec: |
-            post.title = post.title.replace(/[#@]\S+/g, '').replace(/\s+/g, ' ').trim();
-            if (post.title.length > 28) post.title = post.title.slice(0, 28).trim() + '…';
-          template: '<td width="160" align="center" valign="top"><a href="$url"><img src="https://i.ytimg.com/vi/$videoId/oardefault.jpg" width="140" alt="$title"></a><br><sub><a href="$url">$title</a></sub><br><sub>$date</sub></td>'
+            post.title = post.title.replace(/[#@]\S+/g, '').replace(/"/g, '').replace(/\s+/g, ' ').trim();
+          template: '<a href="$url"><img src="https://i.ytimg.com/vi/$videoId/oardefault.jpg" width="130" alt="$title" title="$title"></a> '
