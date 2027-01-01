@@ -41,8 +41,7 @@ def card(title, date, views, new, img):
 <g clip-path="url(#c)"><image href="data:image/jpeg;base64,{img}" x="4" y="4" width="272" height="412" preserveAspectRatio="xMidYMid slice"/>
 <rect width="280" height="420" fill="url(#g)"/></g>
 <rect x="4" y="4" width="272" height="412" rx="18" fill="none" stroke="#8b949e" stroke-opacity=".35" stroke-width="1.5"/>
-{badge}
-<circle cx="140" cy="190" r="26" fill="#000" fill-opacity=".45"/><path d="M132 177l22 13-22 13z"/>
+{badge} 
 {text}<text x="16" y="398" font-size="19" fill-opacity=".75">{date} · {views:,} view{"" if views == 1 else "s"}</text>
 </svg>'''
 
