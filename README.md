@@ -1,6 +1,6 @@
 <div align="center">
 
-### Hi, I'm Sandro 👋
+### Hi, I'm Sandro Jhuliano Cagara 👋
 
 **Full Stack Developer · Graphic Designer · Video Content Creator · Gamer**
 
