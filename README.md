@@ -21,7 +21,7 @@
 - 🎯 **2027 goal:** contribute more to open source
 - 🎮 Off the clock: gaming, music, coding and design
 
-### 🛠️ Tech Stack
+### 🛠️ Tools & Technologies
 
 <p align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="32" height="32" alt="PHP" title="PHP">
