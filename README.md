@@ -4,9 +4,7 @@
 
 **Full Stack Developer · Graphic Designer · Video Content Creator · System Analyst**
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)][youtube]
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)][facebook]
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)][instagram]
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)][youtube] 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)][linkedin]
 [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)][spotify]
 
@@ -125,7 +123,5 @@
 </p>
 
 [spotify]: https://open.spotify.com/playlist/0f2jH42JiPpC1K7E87RA3C
-[youtube]: https://www.youtube.com/@musictasteofficial
-[facebook]: https://www.facebook.com/cagarasandro/
-[instagram]: https://www.instagram.com/sndcgr.dll/
+[youtube]: https://www.youtube.com/@musictasteofficial 
 [linkedin]: https://www.linkedin.com/in/sandrojhulianocagara/
